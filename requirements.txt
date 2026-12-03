@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+openpyxl
+reportlab
+streamlit>=1.50
